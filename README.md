@@ -116,4 +116,4 @@ Tests use an in-thread fake Hindsight (`http.server`); they never call a real ba
 
 ## License
 
-License: TBD by author
+[MIT](LICENSE). Copyright (c) 2026 Trent Halden.

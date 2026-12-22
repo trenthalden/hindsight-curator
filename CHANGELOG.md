@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- License: MIT.
+
 ## 0.2.1 — 2026-11-09
 
 - Agent verifies each scan hit before retiring: `curate_scan` is keyword-only /

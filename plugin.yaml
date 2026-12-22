@@ -7,6 +7,7 @@ description: >-
   via a local journal. Bundles the memory-curate skill. Separate from the
   Hindsight memory-provider plugin — talks only to the public HTTP API.
 author: trenthalden
+license: MIT
 requires_hermes: ">=0.22.0"
 provides_tools:
   - curate_scan
